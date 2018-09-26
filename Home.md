@@ -17,7 +17,7 @@ udevadm expects a command and command specific options. It controls the runtime 
 # Explaination of output
 true - It skips the action of any command given next to it.So ls doesnt work while give next to true
 
-udevadm-
+udevadm monitor displays a log of the kernel events, specifically the UDEV events and changes to their state.
 
 
-
+![](https://github.com/tanuj12/Unix-and-Shell-Programming-16CS33/blob/master/Screenshot%20from%202018-09-26%2013-54-40.png)
